@@ -27,7 +27,7 @@ To install Laravel Uninspire, you can run the following in your project's root:
 composer require jonpurvis/laravel-uninspire
 ```
 
-This package supports PHP 8.3, 8.4, and 8.5, and Laravel 12 and 13.
+This package supports PHP 8.3, 8.4, 8.5, and 8.6, and Laravel 12 and 13.
 
 ## Usage
 
